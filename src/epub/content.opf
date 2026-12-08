@@ -38,15 +38,15 @@
 		<meta property="file-as" refines="#fulltitle">Exiles</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Alienation (Social psychology)--Drama</dc:subject>
-		<dc:subject id="subject-2">Domestic drama</dc:subject>
-		<dc:subject id="subject-3">Authors--Drama</dc:subject>
-		<dc:subject id="subject-4">Dublin (Ireland)--Drama</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2009114692</meta>
+		<dc:subject id="subject-2">Domestic drama</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85038922</meta>
+		<dc:subject id="subject-3">Authors--Drama</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2007101627</meta>
+		<dc:subject id="subject-4">Dublin (Ireland)--Drama</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
 		<meta property="schema:genre">Drama</meta>
